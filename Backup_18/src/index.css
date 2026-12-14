@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+.counter{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+}
+.counter h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+}
+.counter button{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    padding: 5px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: antiquewhite;
+    cursor: pointer;
+    transition: all ease 0.2s;
+}
+.counter button:active{
+    scale: 0.9;
+    
+}
